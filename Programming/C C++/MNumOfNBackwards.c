@@ -4,7 +4,6 @@ int main(void){
     do {
         printf("Enter N: ");
         scanf("%d",&n);
-        n=(int)n;
     }while(n<1);
     m=0;
     for(;n>0;n=n/10){
