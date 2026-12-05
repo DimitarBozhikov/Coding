@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+cmake-build-*/
+build/
+out/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+*.exe
+*.out
+*.o
+*.obj
+*.dSYM/
+.DS_Store
