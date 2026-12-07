@@ -16,6 +16,6 @@ int main(void){
         sum+=a;
     }
     avg= (float)sum/n;
-    printf("avg = %.2f",avg);
+    printf("avg = %.2f \n",avg);
     return 0;
 }
