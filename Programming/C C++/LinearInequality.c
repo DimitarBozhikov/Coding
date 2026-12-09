@@ -13,9 +13,9 @@ int main(void) {
         }
     }else {
         if (a>0) {
-            printf("x > -%.2f\n", x=b/a);
+            printf("x > %.2f\n", x=-(b/a));
         }else {
-            printf("x < -%.2f\n", x=b/a);
+            printf("x < %.2f\n", x=-(b/a));
         }
     }
     return 0;

@@ -12,7 +12,7 @@ int main(void) {
             printf("No solution.\n");
         }
     }else {
-        printf("x is equal to -%.2f\n",x=b/a);
+        printf("x is equal to %.2f\n",x=-(b/a));
     }
     return 0;
 }
