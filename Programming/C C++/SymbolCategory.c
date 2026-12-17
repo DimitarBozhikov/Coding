@@ -10,7 +10,7 @@ int main(void) {
     }else if (c >= '0' && c <= '9') {
         printf("%c -> Digit", c);
     }else {
-        printf("%c -> Other category", c, c);
+        printf("%c -> Other category", c);
     }
     return 0;
 }
