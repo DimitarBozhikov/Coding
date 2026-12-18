@@ -32,7 +32,11 @@ foreach(SOURCE IN LISTS C_FILES)
             string(SUBSTRING "${HASH}" 0 8 HASH)
             set(TARGET_NAME "${TARGET_NAME}_${HASH}")
         endif()
-        add_executable("${TARGET_NAME}" "${SOURCE}")
+        add_executable("${TARGET_NAME}" "${SOURCE}"
+                ../../../raylibtest.c
+                ../raylibtest.c
+                ../raylibtest.c
+                ../IsNValidIdentifier.c)
         if(UNIX AND NOT APPLE)
             target_link_libraries("${TARGET_NAME}" PRIVATE m)
         endif()
